@@ -1,32 +1,19 @@
 {
   "version": "2.2.1",
   "source": "lodestonenews.com",
-  "maintenance": {
-    "title": "All Worlds Maintenance (Dec. 1)",
+  "maintenance": null,
+  "lastMaintenance": {
+    "title": "All Worlds Maintenance (Dec. 1): Follow-up",
     "type": "scheduled",
     "start": 1796104800,
-    "end": 1796119200,
-    "url": "https://na.finalfantasyxiv.com/lodestone/news/detail/c10fb67533654a9a47542ed176cb5a7293a87b5e",
+    "end": 1796118600,
+    "url": "https://na.finalfantasyxiv.com/lodestone/news/detail/d58ccc2cb1eca9232ea4e06b48e080254b4cb868",
     "urls": {
-      "na": "https://na.finalfantasyxiv.com/lodestone/news/detail/c10fb67533654a9a47542ed176cb5a7293a87b5e",
-      "eu": "https://eu.finalfantasyxiv.com/lodestone/news/detail/a2369d4b565180cd9cd9abcb33172fa4b3fe6ce8",
-      "jp": "https://jp.finalfantasyxiv.com/lodestone/news/detail/f8176837f964270480a0491fefc6be47842ed8a8",
-      "fr": "https://fr.finalfantasyxiv.com/lodestone/news/detail/cfebd6acee373e6df4bd7b2530944534f814aa33",
-      "de": "https://de.finalfantasyxiv.com/lodestone/news/detail/0fea3f21fdf1ac3a4977ee9973182777a44e46e2"
-    }
-  },
-  "lastMaintenance": {
-    "title": "All Worlds Maintenance (Nov. 9-10): Follow-up",
-    "type": "scheduled",
-    "start": 1794218400,
-    "end": 1794302100,
-    "url": "https://na.finalfantasyxiv.com/lodestone/news/detail/611e992461bd620df45700041e46569377ee2972",
-    "urls": {
-      "na": "https://na.finalfantasyxiv.com/lodestone/news/detail/611e992461bd620df45700041e46569377ee2972",
-      "eu": "https://eu.finalfantasyxiv.com/lodestone/news/detail/8ac8c6e6e500ad434990990242d05cd37b11b27b",
-      "jp": "https://jp.finalfantasyxiv.com/lodestone/news/detail/9720cb22d18c17264e41da5cfe3aa68b1de96640",
-      "fr": "https://fr.finalfantasyxiv.com/lodestone/news/detail/5a5e2ad2d7549c2e877fbece972a162f28d69e16",
-      "de": "https://de.finalfantasyxiv.com/lodestone/news/detail/c94b949dbd4c16e9e053edf0be370ffb18e85c7a"
+      "na": "https://na.finalfantasyxiv.com/lodestone/news/detail/d58ccc2cb1eca9232ea4e06b48e080254b4cb868",
+      "eu": "https://eu.finalfantasyxiv.com/lodestone/news/detail/d309384b54e819652827f7511513bd4a2235c6b4",
+      "jp": "https://jp.finalfantasyxiv.com/lodestone/news/detail/38fc5eb485fdbb519e2fc5e83c536ecc2aa77117",
+      "fr": "https://fr.finalfantasyxiv.com/lodestone/news/detail/ce0191cb37e015939459a2ae62e720ac7881e93d",
+      "de": "https://de.finalfantasyxiv.com/lodestone/news/detail/6ca0f3d12afded891181a3fb93ae3ec78f2feb8a"
     }
   },
   "events": [
@@ -46,5 +33,5 @@
     }
   ],
   "lastEvent": null,
-  "lastUpdated": 1795684431
+  "lastUpdated": 1796151021
 }
