@@ -1,7 +1,20 @@
 {
   "version": "2.2.1",
   "source": "lodestonenews.com",
-  "maintenance": null,
+  "maintenance": {
+    "title": "All Worlds Maintenance for the Oceanian Data Centre Relocation (Dec. 7-8)",
+    "type": "scheduled",
+    "start": 1796637600,
+    "end": 1796724000,
+    "url": "https://na.finalfantasyxiv.com/lodestone/news/detail/c14dd586301fe2f7fa0a5ff963f4fb7b5e4d0705",
+    "urls": {
+      "na": "https://na.finalfantasyxiv.com/lodestone/news/detail/c14dd586301fe2f7fa0a5ff963f4fb7b5e4d0705",
+      "eu": "https://eu.finalfantasyxiv.com/lodestone/news/detail/89b917c8174d7c4cce5da86da19a1fd3cc3a212d",
+      "jp": "https://jp.finalfantasyxiv.com/lodestone/news/detail/64b410de466681913511d92615aa0ab8ca21339e",
+      "fr": "https://fr.finalfantasyxiv.com/lodestone/news/detail/8828f8708037e49d508688c8430127ca58dcbe74",
+      "de": "https://de.finalfantasyxiv.com/lodestone/news/detail/31e43489d83fe691cb2f8c096a14499afd2e6eb3"
+    }
+  },
   "lastMaintenance": {
     "title": "All Worlds Maintenance (Dec. 1): Follow-up",
     "type": "scheduled",
@@ -33,5 +46,5 @@
     }
   ],
   "lastEvent": null,
-  "lastUpdated": 1796151021
+  "lastUpdated": 1796410097
 }
