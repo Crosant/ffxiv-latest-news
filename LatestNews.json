@@ -30,8 +30,22 @@
         "de": "https://de.finalfantasyxiv.com/lodestone/topics/detail/46a95faa4ae9ed0b5f2b7025df7bb13a9e2f168e"
       },
       "category": "seasonal"
+    },
+    {
+      "title": "Evercold 7-inch Vinyl Single Pre-orders Available from Square Enix Store Plus!",
+      "start": 1797494400,
+      "end": 1798729140,
+      "url": "https://na.finalfantasyxiv.com/lodestone/topics/detail/e49cb16993867b4bea7624e0ffe3a94a7fd3aca8",
+      "urls": {
+        "na": "https://na.finalfantasyxiv.com/lodestone/topics/detail/0ad7c02a9d727161c52ac6ebe5de2008fbca0099",
+        "eu": "https://eu.finalfantasyxiv.com/lodestone/topics/detail/49383bbfa8294bacb9af27f508c9e8f7589f65b0",
+        "jp": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/6b6cd310cc96f206f153e820323328eea4703eae",
+        "fr": "https://fr.finalfantasyxiv.com/lodestone/topics/detail/7f87b53690a9172029118f804ed5405435c1d208",
+        "de": "https://de.finalfantasyxiv.com/lodestone/topics/detail/bc48d6ba53fd327168df85deb6442e7d2a5430e0"
+      },
+      "category": "seasonal"
     }
   ],
   "lastEvent": null,
-  "lastUpdated": 1796734549
+  "lastUpdated": 1797042074
 }
