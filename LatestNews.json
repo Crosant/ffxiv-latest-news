@@ -1,7 +1,20 @@
 {
   "version": "2.2.1",
   "source": "lodestonenews.com",
-  "maintenance": null,
+  "maintenance": {
+    "title": "Companion App Emergency Maintenance (Dec. 18)",
+    "type": "emergency",
+    "start": 1797580800,
+    "end": 1797588000,
+    "url": "https://na.finalfantasyxiv.com/lodestone/news/detail/575d3817adcc7cc00e99cb20caf4c937b4a8b935",
+    "urls": {
+      "na": "https://na.finalfantasyxiv.com/lodestone/news/detail/575d3817adcc7cc00e99cb20caf4c937b4a8b935",
+      "eu": "https://eu.finalfantasyxiv.com/lodestone/news/detail/74cd749064291a10365b5a92507f4c6a1d131160",
+      "jp": "https://jp.finalfantasyxiv.com/lodestone/news/detail/d5190b89d54b8d9012a4ca0f1dff5efe717ac881",
+      "fr": "https://fr.finalfantasyxiv.com/lodestone/news/detail/69ff8a409957e6de12853b1c5277b9fa99511946",
+      "de": null
+    }
+  },
   "lastMaintenance": {
     "title": "All Worlds Maintenance for the Oceanian Data Centre Relocation (Dec. 7-8): Follow-up",
     "type": "scheduled",
@@ -47,5 +60,5 @@
     }
   ],
   "lastEvent": null,
-  "lastUpdated": 1797415713
+  "lastUpdated": 1797581421
 }
