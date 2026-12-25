@@ -1,7 +1,20 @@
 {
   "version": "2.2.1",
   "source": "lodestonenews.com",
-  "maintenance": null,
+  "maintenance": {
+    "title": "[Primal] Hyperion Emergency World Maintenance (Dec. 25)",
+    "type": "emergency",
+    "start": 1798182000,
+    "end": 1798183800,
+    "url": "https://na.finalfantasyxiv.com/lodestone/news/detail/6831870c294b7616a60ffbf5da6f969986255108",
+    "urls": {
+      "na": "https://na.finalfantasyxiv.com/lodestone/news/detail/6831870c294b7616a60ffbf5da6f969986255108",
+      "eu": "https://eu.finalfantasyxiv.com/lodestone/news/detail/dec1ea8dc4e31d32f750a4ddb8da5a912456a80a",
+      "jp": "https://jp.finalfantasyxiv.com/lodestone/news/detail/4d75630d8e8c10917caa90db11b06451ddad2bca",
+      "fr": null,
+      "de": null
+    }
+  },
   "lastMaintenance": {
     "title": "Companion App Emergency Maintenance (Dec. 18)",
     "type": "emergency",
@@ -47,5 +60,5 @@
     }
   ],
   "lastEvent": null,
-  "lastUpdated": 1798002535
+  "lastUpdated": 1798168207
 }
