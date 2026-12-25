@@ -1,7 +1,8 @@
 {
   "version": "2.2.1",
   "source": "lodestonenews.com",
-  "maintenance": {
+  "maintenance": null,
+  "lastMaintenance": {
     "title": "[Primal] Hyperion Emergency World Maintenance (Dec. 25)",
     "type": "emergency",
     "start": 1798182000,
@@ -12,20 +13,6 @@
       "eu": "https://eu.finalfantasyxiv.com/lodestone/news/detail/dec1ea8dc4e31d32f750a4ddb8da5a912456a80a",
       "jp": "https://jp.finalfantasyxiv.com/lodestone/news/detail/4d75630d8e8c10917caa90db11b06451ddad2bca",
       "fr": "https://fr.finalfantasyxiv.com/lodestone/news/detail/f4c3680b7f08fec410c7062145a3a7fecaa6a722",
-      "de": null
-    }
-  },
-  "lastMaintenance": {
-    "title": "Companion App Emergency Maintenance (Dec. 18)",
-    "type": "emergency",
-    "start": 1797580800,
-    "end": 1797588000,
-    "url": "https://na.finalfantasyxiv.com/lodestone/news/detail/575d3817adcc7cc00e99cb20caf4c937b4a8b935",
-    "urls": {
-      "na": "https://na.finalfantasyxiv.com/lodestone/news/detail/575d3817adcc7cc00e99cb20caf4c937b4a8b935",
-      "eu": "https://eu.finalfantasyxiv.com/lodestone/news/detail/74cd749064291a10365b5a92507f4c6a1d131160",
-      "jp": "https://jp.finalfantasyxiv.com/lodestone/news/detail/d5190b89d54b8d9012a4ca0f1dff5efe717ac881",
-      "fr": "https://fr.finalfantasyxiv.com/lodestone/news/detail/69ff8a409957e6de12853b1c5277b9fa99511946",
       "de": null
     }
   },
@@ -57,8 +44,22 @@
         "de": "https://de.finalfantasyxiv.com/lodestone/topics/detail/bc48d6ba53fd327168df85deb6442e7d2a5430e0"
       },
       "category": "seasonal"
+    },
+    {
+      "title": "Heavensturn Begins on 31 December!",
+      "start": 1798729200,
+      "end": 1800284340,
+      "url": "https://na.finalfantasyxiv.com/lodestone/topics/detail/2e19a89f95756a700ce0de0b714f5fb48f5df7d2",
+      "urls": {
+        "na": "https://na.finalfantasyxiv.com/lodestone/topics/detail/2e19a89f95756a700ce0de0b714f5fb48f5df7d2",
+        "eu": "https://eu.finalfantasyxiv.com/lodestone/topics/detail/e9a4420c9195ff14198486002c2ddb921cf6ea79",
+        "jp": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/173ed30671fe95af512fb4f7b797996544110f7d",
+        "fr": "https://fr.finalfantasyxiv.com/lodestone/topics/detail/abb4e8e500d20806027ced1f152b50c1c8d78198",
+        "de": "https://de.finalfantasyxiv.com/lodestone/topics/detail/47f375500e7733e29ace36b77c3e4b00133b192f"
+      },
+      "category": "seasonal"
     }
   ],
   "lastEvent": null,
-  "lastUpdated": 1798171816
+  "lastUpdated": 1798186249
 }
