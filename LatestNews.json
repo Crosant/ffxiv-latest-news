@@ -18,20 +18,6 @@
   },
   "events": [
     {
-      "title": "Announcing the Eorzean Symphony World Tour!",
-      "start": 1796112000,
-      "end": 1799740740,
-      "url": "https://na.finalfantasyxiv.com/lodestone/topics/detail/ff9a765a27236b66f516cac46a8eb33fab7930a3",
-      "urls": {
-        "na": "https://na.finalfantasyxiv.com/lodestone/topics/detail/6980c068417272551bdafc3f215858b2bb08a3a8",
-        "eu": "https://eu.finalfantasyxiv.com/lodestone/topics/detail/8b643feceb60104c4b016cc54414b9d1ef71bfaa",
-        "jp": null,
-        "fr": "https://fr.finalfantasyxiv.com/lodestone/topics/detail/3a658a63e80583855a406d4c8cc4bb8efbc004e7",
-        "de": "https://de.finalfantasyxiv.com/lodestone/topics/detail/46a95faa4ae9ed0b5f2b7025df7bb13a9e2f168e"
-      },
-      "category": "seasonal"
-    },
-    {
       "title": "Evercold 7-inch Vinyl Single Pre-orders Available from Square Enix Store Plus!",
       "start": 1797494400,
       "end": 1798729140,
@@ -46,20 +32,20 @@
       "category": "seasonal"
     },
     {
-      "title": "Heavensturn Begins on 31 December!",
+      "title": "Letter from the Producer LIVE Part XCV Set for 8 & 9 January",
       "start": 1798729200,
       "end": 1800284340,
       "url": "https://na.finalfantasyxiv.com/lodestone/topics/detail/2e19a89f95756a700ce0de0b714f5fb48f5df7d2",
       "urls": {
-        "na": "https://na.finalfantasyxiv.com/lodestone/topics/detail/2e19a89f95756a700ce0de0b714f5fb48f5df7d2",
-        "eu": "https://eu.finalfantasyxiv.com/lodestone/topics/detail/e9a4420c9195ff14198486002c2ddb921cf6ea79",
-        "jp": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/173ed30671fe95af512fb4f7b797996544110f7d",
-        "fr": "https://fr.finalfantasyxiv.com/lodestone/topics/detail/abb4e8e500d20806027ced1f152b50c1c8d78198",
-        "de": "https://de.finalfantasyxiv.com/lodestone/topics/detail/47f375500e7733e29ace36b77c3e4b00133b192f"
+        "na": "https://na.finalfantasyxiv.com/lodestone/topics/detail/cb2c0f8483fb2935ae3e13e2504e74c2e4bfd778",
+        "eu": "https://eu.finalfantasyxiv.com/lodestone/topics/detail/e16c02016665bb4c63a25894f0af4dc5c21dc13c",
+        "jp": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/1a9b7dcb1f1855f5aec7e4407b97688130be09eb",
+        "fr": "https://fr.finalfantasyxiv.com/lodestone/topics/detail/666423a086d138ea79076a00bb6fd1c4f85e7550",
+        "de": "https://de.finalfantasyxiv.com/lodestone/topics/detail/66c956a56ced08aed0fec9175a8ac01b9e61aeae"
       },
       "category": "seasonal"
     }
   ],
   "lastEvent": null,
-  "lastUpdated": 1798186249
+  "lastUpdated": 1798189739
 }
