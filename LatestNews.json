@@ -11,7 +11,7 @@
       "na": "https://na.finalfantasyxiv.com/lodestone/news/detail/6831870c294b7616a60ffbf5da6f969986255108",
       "eu": "https://eu.finalfantasyxiv.com/lodestone/news/detail/dec1ea8dc4e31d32f750a4ddb8da5a912456a80a",
       "jp": "https://jp.finalfantasyxiv.com/lodestone/news/detail/4d75630d8e8c10917caa90db11b06451ddad2bca",
-      "fr": null,
+      "fr": "https://fr.finalfantasyxiv.com/lodestone/news/detail/f4c3680b7f08fec410c7062145a3a7fecaa6a722",
       "de": null
     }
   },
@@ -60,5 +60,5 @@
     }
   ],
   "lastEvent": null,
-  "lastUpdated": 1798168207
+  "lastUpdated": 1798171816
 }
